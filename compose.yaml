@@ -1,0 +1,7 @@
+services:
+  math_monitor_agent:
+    build: ./agents/monitor_agent
+    ports:
+      - "8001:8001"
+    env_file:
+    - ./agents/monitor_agent/.env
